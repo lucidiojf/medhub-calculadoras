@@ -477,7 +477,7 @@
                 <button onclick="mudarTabGuia('tab-antidotos')" id="btn-guia-antidotos" class="btn-guia shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold text-gray-400 border border-transparent">💉 Antídotos (15)</button>
                 <button onclick="mudarTabGuia('tab-peconha')" id="btn-guia-peconha" class="btn-guia shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold text-gray-400 border border-transparent">🐍 Peçonhentos (8)</button>
                 <button onclick="mudarTabGuia('tab-dmhas')" id="btn-guia-dmhas" class="btn-guia shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold text-gray-400 border border-transparent">🫀 DM & HAS</button>
-                <button onclick="mudarTabGuia('tab-presc')" id="btn-guia-presc" class="btn-guia shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold text-gray-400 border border-transparent">📋 Prescrições (673)</button>
+                <button onclick="mudarTabGuia('tab-presc')" id="btn-guia-presc" class="btn-guia shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold text-gray-400 border border-transparent">📋 Prescrições (675)</button>
                 <button onclick="mudarTabGuia('tab-prenatal')" id="btn-guia-prenatal" class="btn-guia shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold text-gray-400 border border-transparent">🤰 Pré-Natal (9)</button>
                 <button onclick="mudarTabGuia('tab-obstetricia')" id="btn-guia-obstetricia" class="btn-guia shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold text-gray-400 border border-transparent">🩺 Obstetrícia (31)</button>
                 <button onclick="mudarTabGuia('tab-puericultura')" id="btn-guia-puericultura" class="btn-guia shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold text-gray-400 border border-transparent">👶 Puericultura (10)</button>
@@ -504,12 +504,12 @@
             <section id="tab-presc" class="sec-guia hidden space-y-3">
                 <div class="bg-white p-2.5 rounded-2xl border border-gray-200 shadow-sm space-y-2">
                     <div class="flex gap-1.5 overflow-x-auto no-scrollbar">
-                        <button type="button" onclick="filtrarOrigemPresc('TODOS')" id="orig-btn-TODOS" class="orig-presc-btn shrink-0 px-2.5 py-1 rounded-xl text-[10px] font-black bg-blue-600 text-white">Todas (673)</button>
-                        <button type="button" onclick="filtrarOrigemPresc('Condutas Base')" id="orig-btn-Condutas Base" class="orig-presc-btn shrink-0 px-2.5 py-1 rounded-xl text-[10px] font-bold bg-gray-100 text-gray-600">📌 Condutas (42)</button>
+                        <button type="button" onclick="filtrarOrigemPresc('TODOS')" id="orig-btn-TODOS" class="orig-presc-btn shrink-0 px-2.5 py-1 rounded-xl text-[10px] font-black bg-blue-600 text-white">Todas (675)</button>
+                        <button type="button" onclick="filtrarOrigemPresc('Condutas Base')" id="orig-btn-Condutas Base" class="orig-presc-btn shrink-0 px-2.5 py-1 rounded-xl text-[10px] font-bold bg-gray-100 text-gray-600">📌 Condutas (44)</button>
                         <button type="button" onclick="filtrarOrigemPresc('Notas Práticas')" id="orig-btn-Notas Práticas" class="orig-presc-btn shrink-0 px-2.5 py-1 rounded-xl text-[10px] font-bold bg-gray-100 text-gray-600">📝 Notas Práticas (226)</button>
                         <button type="button" onclick="filtrarOrigemPresc('Receituário')" id="orig-btn-Receituário" class="orig-presc-btn shrink-0 px-2.5 py-1 rounded-xl text-[10px] font-bold bg-gray-100 text-gray-600">💊 Receituário (405)</button>
                     </div>
-                    <div id="presc-counter" class="text-[10px] text-gray-500 font-semibold px-1">Exibindo 673 prescrições e notas clínicas</div>
+                    <div id="presc-counter" class="text-[10px] text-gray-500 font-semibold px-1">Exibindo 675 prescrições e notas clínicas</div>
                 </div>
                 <div id="lista-presc" class="space-y-3"></div>
             </section>
@@ -1043,7 +1043,10 @@
             { titulo: "🩸 DM2: Insulinoterapia, Tipos de Insulina e Transição NPH → Glargina", cat: "DM Insulinoterapia", imgs: [], txt: "• Quando Iniciar Insulina: Falha de terapia combinada oral, GJ ≥ 300 mg/dL (HbA1c ≥ 10%), cetonúria/emagrecimento, estresse agudo (cirurgia, infecção, IAM/AVC) ou gestação.\n• Esquema Inicial: NPH 10 UI SC ao deitar (ou 0,2 U/kg/dia) ou Glargina/Detemir 0,2 U/kg/dia + manter Metformina. Aumentar 2U a cada 3 dias se GJ > 130; reduzir 4U ou 10% se < 70.\n• Intensificação (4 Etapas): 1) Basal noturna -> 2) Associar Insulina Rápida (IR) no almoço -> 3) 2ª dose de NPH (4U) -> 4) 2 NPH + 3 IR (ou 3 NPH).\n\n• Perfil das Insulinas:\n- Ultrarrápida (Lispro, Asparte, Glulisina): início 5–15 min | pico 30–60 min | duração 4–6h.\n- Rápida (Regular): início 30–60 min | pico 2–3h | duração 3–6h.\n- Intermediária (NPH): início 2–4h | pico 4–12h | duração 12–18h (rolar 20x antes de aspirar; aspirar Rápida ANTES da NPH).\n- Lenta (Glargina, Detemir): início 2–4h | sem pico | duração 24h (NÃO misturar na mesma seringa).\n\n• Transição NPH → Glargina no SUS (Maio 2026): Reduzir ~20% da dose total diária de NPH (Ex: 30 UI/dia NPH × 0,8 = 24 UI Glargina 1x/dia em horário fixo) e ajustar pela GJ." },
             { titulo: "🫀 HAS: Diagnóstico, Semiologia, MAPA/MRPA e Classificação (SBC/AHA 2025)", cat: "HAS Diagnóstico", imgs: [], txt: "• Diagnóstico (Diretriz Brasileira SBC 2025): PAS ≥ 140 mmHg e/ou PAD ≥ 90 mmHg em pelo menos 2 ocasiões no consultório (AHA 2025 considera ≥ 130x80 mmHg), ou medida isolada ≥ 180x110 mmHg / lesão de órgão-alvo.\n• MAPA 24h: Média 24h > 130x80 | Vigília > 135x85 | Sono > 120x70 mmHg.\n• MRPA (5 dias, 3 medidas manhã e 3 tarde, excluindo 1º dia): Média ≥ 130x80 mmHg.\n• Fenômenos: Jaleco Branco (alta no consultório, normal em casa) vs. Mascarada (normal no consultório, alta em casa).\n• Semiologia: Repouso 5 min, bexiga vazia, sem café/exercício/cigarro, manguito cobrindo ≥ 80% do braço (2–3 cm acima da fossa cubital), 3 medidas (média das 2 últimas), pesquisar hipotensão ortostática em idosos/diabéticos.\n\n• Classificação SBC 2025:\n- Normal: < 120 e < 80 mmHg\n- Pré-Hipertensão: 120–139 ou 80–89 mmHg (reavaliar anual)\n- Estágio 1: 140–159 ou 90–99 mmHg\n- Estágio 2: 160–179 ou 100–109 mmHg\n- Estágio 3: ≥ 180 ou ≥ 110 mmHg\n- Sistólica Isolada: PAS ≥ 140 e PAD < 90 mmHg." },
             { titulo: "🫀 HAS: Avaliação de Risco (PREVENT), Metas e MEV", cat: "HAS Risco & Metas", imgs: [], txt: "• 1º Passo — Alto Risco Direto: DM com LOA, AVC/AIT, IAM, DAC, DAOP, HVE, Nefropatia (TFG < 60), Retinopatia moderada-grave, Aneurisma aorta, Estenose carótida sintomática.\n• 2º Passo — Escore PREVENT (10 anos): ≥ 15% Alto Risco | 5–15% Intermediário | < 5% Baixo.\n• 3º Passo — Reclassificação (se intermediário): Homem ≥ 55a / Mulher ≥ 65a, história familiar precoce, tabagismo, dislipidemia, pré-DM, obesidade.\n\n• Meta Pressórica Universal: < 130x80 mmHg para todos (em coronariopatas não reduzir abaixo de 120/70 mmHg; em idosos frágeis ≥ 80a individualizar).\n• Exames de Rotina: GJ, Potássio, Creatinina (TFG), Colesterol total/HDL/TG, Ácido úrico, Urina 1, ECG e Fundoscopia.\n\n• Medidas Não Medicamentosas (MEV): Sódio ≤ 2 g/dia (~5g sal), Dieta DASH, Potássio dietético ≥ 3,5 g/dia (exceto DRC), Exercício aeróbico/resistido 30–60 min 3–6x/sem, IMC < 25 (< 27 se > 65a), CA < 88 cm (M) e < 102 cm (H), Álcool ≤ 2 doses/dia (H) e ≤ 1 dose/dia (M), cessar tabagismo." },
-            { titulo: "🫀 HAS: Estratégia Farmacológica (1ª e 2ª Linhas) e Populações Especiais", cat: "HAS Fármacos", imgs: [], txt: "• Estratégia Inicial:\n- Pré-HAS ou Estágio 1 Baixo Risco: MEV (se sem resposta em 4 sem -> monoterconst prescricoesData = [
+            { titulo: "🫀 HAS: Estratégia Farmacológica (1ª e 2ª Linhas) e Populações Especiais", cat: "HAS Fármacos", imgs: [], txt: "• Estratégia Inicial:\n• Estratégia Inicial:\n- Pré-HAS ou Estágio 1 Baixo Risco: MEV (se sem resposta em 4 sem -> monoterapia).\n- Estágio 1 Alto Risco, Estágio 2 ou Estágio 3: Iniciar com combinação dupla (preferencialmente comprimido único: Tiazídico + IECA/BRA ou BCC). Nunca associar IECA + BRA.\n\n• 1ª Linha:\n1. Diuréticos Tiazídicos (preferir Clortalidona 12,5–50mg ou Indapamida 1,5–3mg sobre HCTZ 12,5–50mg): ótimos para negros, idosos e osteoporose. Efeitos: 4 HIPO (hipovolemia, hipoK, hipoNa, hipoMg) e 3 HIPER (glicemia, lipídios, ácido úrico).\n2. IECA (Enalapril 2,5–40mg, Captopril 25–150mg, Ramipril 2,5–10mg): escolha em jovens/brancos, nefropatia, IC e DAC. Contraindicados na gestação, estenose bilateral de artéria renal e K > 5,5.\n3. BRA (Losartana 12,5–100mg, Valsartana 80–320mg): mesmas indicações dos IECA (sem tosse/angioedema) + efeito uricosúrico.\n4. Antagonistas dos Canais de Cálcio — BCC (Anlodipino 5–10mg, Nifedipino 30–60mg, Diltiazem, Verapamil): ótimos em idosos, negros, DAOP e angina. Evitar Nifedipino em IAM/angina instável e Verapamil/Diltiazem na IC sistólica.\n\n• 2ª Linha e Populações Especiais:\n- Betabloqueadores (Propranolol 40–160mg, Metoprolol 50–100mg): pós-IAM, angina, IC sistólica, taquiarritmias, enxaqueca, tremor essencial.\n- Furosemida (20–80mg): edema, IC ou TFG < 30 mL/min (Cr > 2,5).\n- Espironolactona (25–100mg): 4ª droga na HAS resistente e hiperaldosteronismo primário.\n- Gestantes: Metildopa (500–3000mg/dia — 1ª escolha) e Hidralazina (50–100mg/dia VO ou IV na crise).\n- Prostatismo (HPB): Alfabloqueadores (Doxazosina 2–8mg, Clonidina 0,1–0,2mg).\n\n• HAS Resistente: PA não controlada com ≥ 3 anti-hipertensivos de classes distintas em doses máximas toleradas (sendo 1 diurético) -> investigar má adesão, efeito do jaleco branco e causas secundárias." }
+        ];
+
+        const prescricoesData = [
     {
         "titulo": "Drogas de Urgência Injetáveis Pediátricas",
         "cat": "Peds Urgência",
@@ -1295,6 +1298,18 @@
         "cat": "Urgência",
         "txt": "â¢ 151 - 200 mg/dL: 2 UI SC\nâ¢ 201 - 250 mg/dL: 4 UI SC\nâ¢ 251 - 300 mg/dL: 6 UI SC\nâ¢ 301 - 350 mg/dL: 8 UI SC\nâ¢ 351 - 400 mg/dL: 10 UI SC\nâ¢ Acima de 400 mg/dL: 12 UI SC",
         "origem": "Condutas Base"
+    },
+    {
+        "titulo": "Profilaxia da Raiva Humana (Pós-Exposição)",
+        "cat": "Urgência / Vacinas",
+        "origem": "Condutas Base",
+        "txt": "• Classificação do Contato/Acidente:\n- Contato Indireto: Manipulação de utensílios potencialmente contaminados, lambedura da pele íntegra, acidentes com agulhas durante aplicação de vacina animal → NÃO são considerados acidentes de risco e NÃO exigem esquema profilático.\n- Acidentes Leves: Ferimentos superficiais pouco extensos, geralmente únicos, em tronco e membros (exceto mãos, polpas digitais e plantas dos pés) por mordedura ou arranhadura (unhas/dentes); lambedura de pele com lesões superficiais.\n- Acidentes Graves: Ferimentos na cabeça, face, pescoço, mãos, polpas digitais e/ou plantas dos pés; ferimentos profundos, múltiplos ou extensos em qualquer região; lambedura de mucosas ou de pele com lesão grave; ferimento profundo por unha de animal.\n\n• Conduta — Contato Indireto:\n- Não indicar profilaxia (apenas lavar com água e sabão).\n\n• Conduta — Acidentes Leves:\na) Cão ou gato SEM suspeita de raiva no momento da agressão: Lavar com água e sabão; observar o animal por 10 dias. Se permanecer sadio, encerrar o caso. Se morrer, desaparecer ou ficar raivoso: administrar 4 doses de vacina (dias 0, 3, 7 e 14) via IM.\nb) Cão ou gato CLINICAMENTE SUSPEITO no momento da agressão: Lavar com água e sabão; iniciar 2 doses de vacina (dias 0 e 3) e observar o animal por 10 dias. Se após 10 dias a suspeita for descartada, encerrar o caso. Se morrer, desaparecer ou ficar raivoso: completar as 4 doses (dias 7 e 14) via IM.\nc) Cão ou gato raivoso, desaparecido ou morto, ou animais domésticos de interesse econômico/produção: Lavar com água e sabão; iniciar profilaxia com 4 doses de vacina (dias 0, 3, 7 e 14) via IM (sem necessidade de soro em acidente leve).\n\n• Conduta — Acidentes Graves:\na) Cão ou gato SEM suspeita de raiva no momento da agressão: Lavar com água e sabão; observar o animal por 10 dias e iniciar profilaxia com 2 doses de vacina (dias 0 e 3) via IM. Se após 10 dias a suspeita for descartada, encerrar o caso. Se morrer, desaparecer ou ficar raivoso: completar as 4 doses (dias 7 e 14) via IM.\nb) Cão ou gato CLINICAMENTE SUSPEITO no momento da agressão: Lavar com água e sabão; iniciar profilaxia imediata com Soro (SAR ou IGHAR) + 4 doses de vacina (dias 0, 3, 7 e 14) via IM. Se após 10 dias a suspeita for descartada, suspender profilaxia e encerrar o caso.\nc) Cão ou gato raivoso, desaparecido ou morto, ou animais domésticos de interesse econômico/produção: Lavar com água e sabão; iniciar imediata profilaxia com Soro (SAR ou IGHAR) + 4 doses de vacina (dias 0, 3, 7 e 14) via IM.\nd) Morcegos ou outros animais silvestres (inclusive os domiciliados): Lavar com água e sabão; iniciar imediata profilaxia com Soro (SAR ou IGHAR) + 4 doses de vacina (dias 0, 3, 7 e 14) via IM."
+    },
+    {
+        "titulo": "Profilaxia do Tétano Acidental (Vacina, TIG e SAT)",
+        "cat": "Urgência / Vacinas",
+        "origem": "Condutas Base",
+        "txt": "• Imunobiológicos Disponíveis:\n- Vacinas: DTP (< 7 anos) ou dT dupla adulto (≥ 7 anos) / TT → Dose: 0,5 mL IM (esquema básico de 3 doses com intervalo de 60 dias; reforço a cada 10 anos).\n- Imunoglobulina Humana Antitetânica (TIG — Tetanogamma® / Tetanobulin® FA 250 UI): Dose de 250 a 500 UI IM (aplicar em grupo muscular diferente da vacina).\n- Soro Antitetânico (SAT — na ausência de TIG): 3.000 a 5.000 UI IM (após teste/dessensibilização conforme protocolo).\n\n• Ferimento de Baixo Risco (superficiais, limpos, sem corpo estranho ou tecidos desvitalizados):\n- Limpeza e desinfecção com SF 0,9% e antisséptico; desbridar se necessário.\n- História vacinal desconhecida ou < 3 doses: Apenas VACINAR (iniciar/completar esquema de 3 doses).\n- Vacinação completa há < 10 anos: Não fazer vacina nem soro/TIG.\n- Vacinação completa há ≥ 10 anos: Apenas VACINAR (1 dose de reforço).\n\n• Ferimento de Alto Risco (lesões profundas ou superficiais contaminadas, corpos estranhos, tecido desvitalizado, queimaduras, feridas puntiformes, arma branca ou fogo, mordeduras, politraumas, fraturas expostas):\n- Limpeza rigorosa com SF 0,9% e antisséptico, retirada de corpos estranhos, desbridamento de tecidos desvitalizados e uso local de água oxigenada.\n- História vacinal desconhecida ou < 3 doses: VACINAR (agendar próximas doses) + aplicar TIG 250 UI IM (ou SAT) em grupo muscular diferente.\n- Vacinação completa há < 5 anos: Não fazer nada.\n- Vacinação completa entre 5 e 10 anos: VACINAR (1 reforço); aplicar TIG 250 UI IM (ou SAT) apenas se paciente imunodeprimido, desnutrido grave ou idoso.\n- Vacinação completa há ≥ 10 anos: VACINAR (1 reforço) + avaliar TIG 250 UI IM (ou SAT) em imunodeprimidos, desnutridos graves, idosos ou se não houver garantia de cuidados adequados com a ferida."
     },
     {
         "titulo": "Hipoglicemia Neonatal (Esquema Completo)",
@@ -5083,12 +5098,6 @@
         "origem": "Receituário"
     }
 ];
-de Hemácias (1 CH eleva em média 1 g/dL de Hb e 3% de Hto em adulto de 70 kg)." },
-            { titulo: "Classificação da Densitometria Óssea (DMO)", cat: "Reumatologia / Ortopedia", txt: "• Critérios da OMS (T-Score):\n- DMO Normal: T-score entre +2,5 e -1,0 DP.\n- Osteopenia: T-score entre -1,0 e -2,5 DP.\n- Osteoporose: T-score ≤ -2,5 DP.\n- Osteoporose Estabelecida/Grave: T-score ≤ -2,5 DP associado a fratura por fragilidade." },
-            { titulo: "Ceratose Actínica / Solar: ATA e Fórmula Tópica", cat: "Dermatologia", txt: "• Ácido Tricloroacético (ATA):\n- Face: 35%.\n- Tórax e Membros: 50%.\n\n• Fórmula Tópica Manipulada:\n- Diclofenaco sódico 3% + Ácido Hialurônico 2,5% em Gel Creme qsp 100 g.\n- Posologia: Aplicar nas lesões 2 vezes ao dia por 90 dias." },
-            { titulo: "Interpretação e Diagnóstico pela Hemoglobina Glicada (HbA1c)", cat: "Endocrinologia / DM", txt: "• Valores de Referência:\n- Normal: menor que 5,7%.\n- Pré-Diabetes: 5,7% a 6,4%.\n- Diabetes Mellitus: a partir de 6,5% (confirmar em segunda amostra se assintomático)." },
-            { titulo: "Insulina Rápida (Esquema de Correção / HGT)", cat: "Urgência", txt: "• 151 - 200 mg/dL: 2 UI SC\n• 201 - 250 mg/dL: 4 UI SC\n• 251 - 300 mg/dL: 6 UI SC\n• 301 - 350 mg/dL: 8 UI SC\n• 351 - 400 mg/dL: 10 UI SC\n• Acima de 400 mg/dL: 12 UI SC" }
-        ];
 
         const prenatalData = [
             { titulo: "Definição e Calendário de Consultas no Pré-Natal", cat: "Pré-Natal Geral", txt: "• Definição: Assistência médica prestada à gestante durante toda a gravidez, visando prevenir complicações maternas e fetais.\n\n• Calendário Mínimo (Ministério da Saúde):\n- Mínimo de 6 consultas: 1 no 1º trimestre, 2 no 2º trimestre e 3 no 3º trimestre.\n\n• Frequência Ideal:\n- Até a 28ª semana: mensalmente.\n- Da 28ª até a 36ª semana: quinzenalmente.\n- Da 36ª até a 41ª semana: semanalmente.\n⚠️ Não existe alta do pré-natal antes do parto." },
@@ -5517,14 +5526,29 @@ de Hemácias (1 CH eleva em média 1 g/dL de Hb e 3% de Hto em adulto de 70 kg).
             renderizarListaPrescricoes();
         }
 
-        function renderizarListaPrescricoes() {
+        let limitePrescVisivel = 60;
+
+        function mostrarMaisPrescricoes() {
+            limitePrescVisivel += 100;
+            renderizarListaPrescricoes(true);
+        }
+
+        function renderizarListaPrescricoes(manterLimite) {
+            if (!manterLimite) limitePrescVisivel = 60;
             const q = (document.getElementById('globalSearch') ? document.getElementById('globalSearch').value : '').toLowerCase().trim();
-            let count = 0;
-            const htmlCards = prescricoesData.map((p, i) => {
+            const filtrados = [];
+            for (let i = 0; i < prescricoesData.length; i++) {
+                const p = prescricoesData[i];
                 const matchOrigem = (origemPrescAtiva === 'TODOS' || p.origem === origemPrescAtiva);
-                const matchBusca = (!q || p.titulo.toLowerCase().includes(q) || p.cat.toLowerCase().includes(q) || p.txt.toLowerCase().includes(q));
-                if (!matchOrigem || !matchBusca) return '';
-                count++;
+                if (!matchOrigem) continue;
+                if (q && !p.titulo.toLowerCase().includes(q) && !p.cat.toLowerCase().includes(q) && !p.txt.toLowerCase().includes(q)) continue;
+                filtrados.push({ p, i });
+            }
+            const totalFiltrado = filtrados.length;
+            const limiteEfetivo = q ? Math.min(totalFiltrado, 150) : Math.min(totalFiltrado, limitePrescVisivel);
+            const slice = filtrados.slice(0, limiteEfetivo);
+
+            let htmlCards = slice.map(({ p, i }) => {
                 const badgeOrigem = p.origem === 'Notas Práticas' ? 'bg-amber-50 text-amber-800 border-amber-200' :
                                     (p.origem === 'Receituário' ? 'bg-emerald-50 text-emerald-800 border-emerald-200' : 'bg-slate-100 text-slate-700 border-slate-200');
                 return `
@@ -5541,9 +5565,14 @@ de Hemácias (1 CH eleva em média 1 g/dL de Hb e 3% de Hto em adulto de 70 kg).
                     </div>
                 `;
             }).join('');
+
+            if (totalFiltrado > limiteEfetivo) {
+                htmlCards += `<button type="button" onclick="mostrarMaisPrescricoes()" class="w-full py-3 bg-blue-50 hover:bg-blue-100 text-blue-800 font-bold rounded-2xl border border-blue-200 text-xs">⬇️ Carregar mais (${totalFiltrado - limiteEfetivo} restantes)</button>`;
+            }
+
             document.getElementById('lista-presc').innerHTML = htmlCards || '<div class="text-center text-xs text-gray-400 py-8">Nenhuma prescrição encontrada para este filtro.</div>';
             const counterEl = document.getElementById('presc-counter');
-            if (counterEl) counterEl.innerText = `Exibindo ${count} de ${prescricoesData.length} prescrições e notas clínicas`;
+            if (counterEl) counterEl.innerText = `Exibindo ${slice.length} de ${totalFiltrado} prescrições (${prescricoesData.length} no total)`;
         }
 
         function renderizarGuia() {
